@@ -7,10 +7,10 @@ from pathlib import Path
 import shutil
 
 # Defining the destination path
-destination_path = Path(r"C:\Users\psoma\OneDrive\Υπολογιστής\Ο Φάκελός μου\Desktop Dump")
+destination_path = Path(r"C:\Users\ ... enter your destination path \Desktop Dump")
 
-# Defining the dekstop path
-desktop_path = Path(r"C:\Users\psoma\OneDrive\Υπολογιστής")
+# Defining the desktop path
+desktop_path = Path(r"C:\Users\ ... enter your desktop path")
 
 # Defining the existing structure of the desktop, i.e. which folders/files are allowed on the desktop
 existing_desktop_structure = [
