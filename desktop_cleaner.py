@@ -1,6 +1,5 @@
 '''
-This project checks the desktop and if there is a new file or folder or program on it, 
-besides the ones already there, it moves it to a specific folder named "Desktop Dump"
+This project checks the desktop for any new files/directories/programs on it besides the ones specified, and moves them to a specific folder named "Desktop Dump"
 '''
 
 from pathlib import Path
@@ -14,8 +13,9 @@ destination_path = Path(r"C:\Users\ ... enter your destination path \Desktop Dum
 
 # Defining the existing structure of the desktop, i.e. which folders/files are allowed on the desktop
 existing_desktop_structure = [
+    "desktop.ini",
     "Visual Studio Code.lnk", 
-    "enter any other directories you may have in your desktop"]
+    "enter any other files or folders you may have in your desktop"]
 
 # Looping through each item on the desktop and checking if it is not part of the existing structure
 # If not, it is moved to the destination
