@@ -75,8 +75,8 @@ for item in list(desktop_path.iterdir()):
         # build a new name: name without suffix + counter + suffix.
         # Example: file1.txt -> file10.txt, then file11.txt, and so on.
         while target.exists():
-            counter += 1
             target = destination_path / f"{item.stem}{counter}{item.suffix}"
+            counter += 1
 
         # Move the item to the dump folder. "target" is either the original name
         # (if it was free) or the first free new name found by the loop.
